@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities - Book Corner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Book Corner</h1>
+        <p>Find your next favorite book</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="resources.html">Books & Resources</a>
+        <a href="activities.html" class="active">Activities</a>
+        <a href="contact.html">Contact</a>
+        <a href="stories.html">Success Stories</a>
+        <a href="support.html">Services & Support</a>
+    </nav>
+    <main>
+        <h2>Reading Activities</h2>
+        <p>Try this short quiz and check how much you know about books.</p>
+        <form>
+            <h3>Book Quiz</h3>
+            <p>1. Which book is about building better habits?</p>
+            <label><input type="radio" name="q1" value="a"> The Hobbit</label><br>
+            <label><input type="radio" name="q1" value="b"> Atomic Habits</label><br>
+            <label><input type="radio" name="q1" value="c"> Clean Code</label>
+            <p>2. Which category includes programming books?</p>
+            <label><input type="radio" name="q2" value="a"> Technology</label><br>
+            <label><input type="radio" name="q2" value="b"> Fiction</label><br>
+            <label><input type="radio" name="q2" value="c"> History</label>
+            <p>3. Which website offers free public-domain ebooks?</p>
+            <label><input type="radio" name="q3" value="a"> Project Gutenberg</label><br>
+            <label><input type="radio" name="q3" value="b"> Book Corner</label>
+            <p><a class="button" href="#answers">Check Answers</a> <input type="reset" value="Clear Answers"></p>
+        </form>
+        <h3>Weekly Reading Checklist</h3>
+        <p>Tick each activity when you complete it.</p>
+        <form>
+            <label><input type="checkbox" name="reading" value="choose"> Choose a new book</label><br>
+            <label><input type="checkbox" name="reading" value="read"> Read for 15 minutes</label><br>
+            <label><input type="checkbox" name="reading" value="notes"> Write a short summary</label><br>
+            <p><input type="reset" value="Reset Checklist"></p>
+        </form>
+        <section id="answers">
+            <h3>Quiz Answer Key</h3>
+            <ol><li>Atomic Habits</li><li>Technology</li><li>Project Gutenberg</li></ol>
+            <p>Compare your selections with the answer key.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Book Corner | Web-Based Programming - Phase 1 | 2026</p>
+    </footer>
+</body>
+</html>
